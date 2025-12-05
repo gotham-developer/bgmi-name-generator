@@ -1,0 +1,20 @@
+/* Animated background */
+.scrolling-bg {
+    background-image: url('/images/hero.png');
+    background-repeat: repeat;
+    background-size: 900px;
+    animation: scrollBgVertical 35s linear infinite;
+    opacity: 0.5;
+    z-index: 1;
+}
+
+/* Vertical infinite scrolling */
+@keyframes scrollBgVertical {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 0 -2500px;
+    }
+}
